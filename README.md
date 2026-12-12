@@ -1,4 +1,4 @@
-# TILIN VENTAS — tienda virtual para Pterodactyl
+# TILIN VENTAS — tienda virtual 
 
 ## Incluye
 - Registro e inicio de sesión de clientes.
